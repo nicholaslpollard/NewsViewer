@@ -6,131 +6,70 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NewsViewer</title>
     <style>
+        * { box-sizing: border-box; }
         body {
-            font-family: Arial, sans-serif;
+            margin: 0;
             background: #f3f6fa;
             color: #263548;
-            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
         }
-
         header {
             background: #233952;
             color: white;
+            padding: 30px 15px;
             text-align: center;
-            padding: 25px 12px;
         }
-
-        header h1 {
-            margin: 0 0 8px;
-        }
-
-        header p {
-            margin: 0;
-        }
-
-        main {
-            max-width: 1140px;
-            margin: 25px auto;
-            padding: 0 15px;
-        }
-
+        header h1 { margin: 0 0 5px; }
+        header p { margin: 0; color: #dbe7f2; }
+        main { max-width: 1180px; margin: 24px auto; padding: 0 14px; }
         section {
             background: white;
             border: 1px solid #dce4ec;
-            border-radius: 8px;
+            border-radius: 9px;
+            padding: 21px;
             margin-bottom: 18px;
-            padding: 20px;
         }
-
-        h2 {
-            color: #233952;
-            margin-top: 0;
-        }
-
-        label {
-            font-weight: bold;
-        }
-
-        input, select, button {
-            padding: 9px;
-            font-size: 15px;
-        }
-
-        input {
-            width: 120px;
-        }
-
+        h2 { color: #233952; margin: 0 0 14px; }
+        h3 { color: #233952; margin: 22px 0 10px; }
+        p { margin: 10px 0; }
+        a { color: #215c92; }
+        label { font-weight: bold; }
+        input, select, button { padding: 9px; font-size: 15px; }
+        input[type="text"] { width: 135px; }
         button {
             background: #233952;
             color: white;
             border: 0;
-            border-radius: 4px;
+            border-radius: 5px;
+            padding: 10px 16px;
             cursor: pointer;
-            padding: 9px 14px;
         }
-
-        button:hover {
-            background: #345777;
-        }
-
-        .muted {
-            color: #607287;
-            font-size: 14px;
-        }
-
-        .table-wrap {
-            overflow-x: auto;
-        }
-
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            font-size: 14px;
-        }
-
-        th, td {
-            border-bottom: 1px solid #e3e8ee;
-            padding: 10px;
-            text-align: left;
-            vertical-align: top;
-        }
-
-        th {
-            background: #edf2f7;
-            white-space: nowrap;
-        }
-
-        td.number {
-            white-space: nowrap;
-        }
-
-        a {
-            color: #215c92;
-        }
-
+        button:hover { background: #345777; }
+        .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+        .muted { color: #607287; font-size: 14px; }
+        .notice { background: #fff6e5; border-radius: 5px; padding: 12px; }
+        .selected { border-left: 5px solid #3d719b; }
         .pill {
             display: inline-block;
-            padding: 3px 8px;
-            border-radius: 12px;
             background: #eaf0f7;
+            border-radius: 12px;
+            padding: 3px 8px;
             font-size: 12px;
         }
-
-        .selected {
-            border-left: 4px solid #3d719b;
-        }
-
-        .controls {
-            display: flex;
-            gap: 12px;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        .notice {
-            background: #fff6e5;
-            padding: 12px;
-            border-radius: 5px;
+        .table-wrap { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        th, td { padding: 10px; text-align: left; vertical-align: top; border-bottom: 1px solid #e3e8ee; }
+        th { background: #edf2f7; white-space: nowrap; }
+        td.number { white-space: nowrap; font-variant-numeric: tabular-nums; }
+        tr.current-method { background: #eaf4fc; }
+        .chart-box { max-width: 940px; margin: 12px auto; }
+        #reactionChart { width: 100%; height: auto; display: block; }
+        .footer-note { margin: 16px 0 25px; }
+        @media (max-width: 650px) {
+            section { padding: 14px; }
+            th, td { padding: 8px; }
+            .controls { align-items: stretch; }
         }
     </style>
 </head>
@@ -143,35 +82,21 @@
 <main>
     <section>
         <h2>Search Company News</h2>
-
         <form method="get" class="controls">
             <label for="ticker">Stock symbol:</label>
-            <input
-                id="ticker"
-                type="text"
-                name="ticker"
-                value="{{ ticker }}"
-                maxlength="12"
-                required
-            >
+            <input id="ticker" type="text" name="ticker" value="{{ ticker }}" maxlength="12" required>
             <button type="submit">Search News</button>
         </form>
-
         <p class="muted">
-            Showing locally saved headlines for {{ ticker }}.
-            Prices available: {{ price_count }} trading sessions.
+            Showing saved headlines for {{ ticker }}. Available stock-price sessions: {{ price_count }}.
+            Search works with stocks already imported into the database.
         </p>
     </section>
 
     <section>
         <h2>Available News Articles</h2>
-
         {% if articles %}
-            <p class="muted">
-                Choose an article to compare it with earlier news
-                about the same stock. Newest articles are first.
-            </p>
-
+            <p class="muted">Choose an article to compare it with older news about the same stock. Newest articles appear first.</p>
             <div class="table-wrap">
                 <table>
                     <thead>
@@ -183,27 +108,18 @@
                             <th>Action</th>
                         </tr>
                     </thead>
-
                     <tbody>
                         {% for article in articles %}
                         <tr>
-                            <td>
-                                {{ article.first_seen_at|date:"M j, Y" }}
-                            </td>
+                            <td class="number">{{ article.first_seen_at|date:"M j, Y" }}</td>
                             <td>
                                 {{ article.headline }}
                                 <div class="muted">{{ article.source }}</div>
                             </td>
                             <td>{{ article.event_category }}</td>
+                            <td><span class="pill">{{ article.sentiment|title }}</span></td>
                             <td>
-                                <span class="pill">
-                                    {{ article.sentiment|title }}
-                                </span>
-                            </td>
-                            <td>
-                                <a href="?ticker={{ ticker }}&amp;article={{ article.id }}&amp;match={{ match_method }}&amp;period={{ period }}#analysis">
-                                    Analyze
-                                </a>
+                                <a href="?ticker={{ ticker }}&amp;article={{ article.id }}&amp;match={{ match_method }}&amp;period={{ period }}#analysis">Analyze</a>
                             </td>
                         </tr>
                         {% endfor %}
@@ -211,125 +127,61 @@
                 </table>
             </div>
         {% else %}
-            <p class="notice">
-                No saved news for {{ ticker }} yet.
-                Run the import command from the terminal first.
-            </p>
+            <p class="notice">There is no saved news for {{ ticker }}. Import the ticker's data first.</p>
         {% endif %}
     </section>
 
     {% if selected %}
     <section class="selected" id="analysis">
         <h2>Selected Article</h2>
-
         <p><strong>{{ selected.headline }}</strong></p>
-
         <p>
             {{ selected.first_seen_at|date:"M j, Y, g:i A T" }}
             | {{ selected.event_category }}
-            | {{ selected.sentiment|title }}
-            ({{ selected.sentiment_score }})
+            | {{ selected.sentiment|title }} sentiment
+            (VADER score: {{ selected.sentiment_score }})
         </p>
-
-        <p>
-            <a href="{{ selected.url }}" target="_blank" rel="noopener noreferrer">
-                Read source article
-            </a>
-        </p>
+        <p><a href="{{ selected.url }}" target="_blank" rel="noopener noreferrer">Read source article</a></p>
     </section>
 
     <section>
         <h2>Similar Historical News</h2>
-
         <form method="get" action="#analysis" class="controls">
             <input type="hidden" name="ticker" value="{{ ticker }}">
             <input type="hidden" name="article" value="{{ selected.id }}">
 
             <label for="match">Compare by:</label>
-
             <select id="match" name="match">
-                <option value="sentiment"
-                    {% if match_method == 'sentiment' %}selected{% endif %}>
-                    Sentiment
+                {% for value, name in match_methods %}
+                <option value="{{ value }}" {% if match_method == value %}selected{% endif %}>
+                    {{ name }}
                 </option>
-
-                <option value="headline"
-                    {% if match_method == 'headline' %}selected{% endif %}>
-                    Headline Keywords
-                </option>
-
-                <!--<option value="category"
-                    {% if match_method == 'category' %}selected{% endif %}>
-                    Event Category-
-                </option>
-
-                <option value="combined"
-                    {% if match_method == 'combined' %}selected{% endif %}>
-                    Combined
-                </option>
-            -->
+                {% endfor %}
             </select>
 
             <label for="period">Price comparison:</label>
-
             <select id="period" name="period">
-                <option value="all"
-                    {% if period == 'all' %}selected{% endif %}>
-                    All periods
-                </option>
-
-                <option value="1"
-                    {% if period == '1' %}selected{% endif %}>
-                    1 trading day
-                </option>
-
-                <option value="3"
-                    {% if period == '3' %}selected{% endif %}>
-                    3 trading days
-                </option>
-
-                <option value="5"
-                    {% if period == '5' %}selected{% endif %}>
-                    5 trading days
-                </option>
-
-                <option value="10"
-                    {% if period == '10' %}selected{% endif %}>
-                    10 trading days
-                </option>
+                <option value="all" {% if period == 'all' %}selected{% endif %}>All periods</option>
+                <option value="1" {% if period == '1' %}selected{% endif %}>1 trading day</option>
+                <option value="3" {% if period == '3' %}selected{% endif %}>3 trading days</option>
+                <option value="5" {% if period == '5' %}selected{% endif %}>5 trading days</option>
+                <option value="10" {% if period == '10' %}selected{% endif %}>10 trading days</option>
             </select>
-
             <button type="submit">Apply</button>
         </form>
 
         {% if match_method == 'sentiment' %}
-        <p class="muted">
-            Showing historical articles with the same sentiment
-            as the selected article. Keywords and event categories
-            are used to rank the matches.
-        </p>
+            <p class="muted">Sentiment: matches the same positive, negative, or neutral label. The headlines may discuss different subjects.</p>
         {% elif match_method == 'headline' %}
-        <p class="muted">
-            Showing historical articles with similar headline keywords.
-            Sentiment and event categories may differ.
-        </p>
-        {% elif match_method == 'category' %}
-        <p class="muted">
-            Showing historical articles from the same event category.
-            Articles classified as Other are not matched by category.
-        </p>
+            <p class="muted">Headline Similarity: compares words and word fragments using TF-IDF and cosine similarity, without stock-specific rules.</p>
         {% else %}
-        <p class="muted">
-            Showing historical articles ranked using headline keywords
-            (50%), event category (35%), and sentiment (15%).
-        </p>
+            <p class="muted">Headline + Sentiment: the headlines must be similar and have the same sentiment label.</p>
         {% endif %}
 
         <p class="muted">
-            Up to 10 earlier matches are shown, with one representative
-            article per date and category. Day 0 is the last completed
-            close before the article. Returns use following trading-session
-            closing prices.
+            Showing up to 10 older matches, with repeated headlines from the same date removed.
+            Day 0 is the latest completed closing price before the news.
+            The return periods count trading sessions rather than calendar days.
         </p>
 
         {% if matches %}
@@ -340,75 +192,44 @@
                         <th>Historical Article</th>
                         <th>Match</th>
                         <th>Day 0 Close</th>
-
-                        {% if period == 'all' or period == '1' %}
-                        <th>1 Day</th>
-                        {% endif %}
-
-                        {% if period == 'all' or period == '3' %}
-                        <th>3 Days</th>
-                        {% endif %}
-
-                        {% if period == 'all' or period == '5' %}
-                        <th>5 Days</th>
-                        {% endif %}
-
-                        {% if period == 'all' or period == '10' %}
-                        <th>10 Days</th>
-                        {% endif %}
+                        {% if period == 'all' or period == '1' %}<th>1 Day</th>{% endif %}
+                        {% if period == 'all' or period == '3' %}<th>3 Days</th>{% endif %}
+                        {% if period == 'all' or period == '5' %}<th>5 Days</th>{% endif %}
+                        {% if period == 'all' or period == '10' %}<th>10 Days</th>{% endif %}
+                        <th>Next-Day Volume</th>
                     </tr>
                 </thead>
-
                 <tbody>
                     {% for row in matches %}
                     <tr>
                         <td>
-                            <a href="{{ row.article.url }}"
-                               target="_blank"
-                               rel="noopener noreferrer">
-                                {{ row.article.headline }}
-                            </a>
-
+                            <a href="{{ row.article.url }}" target="_blank" rel="noopener noreferrer">{{ row.article.headline }}</a>
                             <div class="muted">
                                 {{ row.article.first_seen_at|date:"M j, Y" }}
                                 — {{ row.article.event_category }}
                                 — {{ row.article.sentiment|title }}
                             </div>
                         </td>
-
                         <td class="number">{{ row.match_label }}</td>
-
                         <td class="number">
-                            {% if row.baseline != None %}
-                                ${{ row.baseline|floatformat:2 }}
-                            {% else %}
-                                N/A
-                            {% endif %}
+                            {% if row.baseline != None %}${{ row.baseline|floatformat:2 }}{% else %}N/A{% endif %}
                         </td>
-
-                        {% if period == 'all' or period == '1' %}
-                        <td class="number">{{ row.d1 }}</td>
-                        {% endif %}
-
-                        {% if period == 'all' or period == '3' %}
-                        <td class="number">{{ row.d3 }}</td>
-                        {% endif %}
-
-                        {% if period == 'all' or period == '5' %}
-                        <td class="number">{{ row.d5 }}</td>
-                        {% endif %}
-
-                        {% if period == 'all' or period == '10' %}
-                        <td class="number">{{ row.d10 }}</td>
-                        {% endif %}
+                        {% if period == 'all' or period == '1' %}<td class="number">{{ row.d1 }}</td>{% endif %}
+                        {% if period == 'all' or period == '3' %}<td class="number">{{ row.d3 }}</td>{% endif %}
+                        {% if period == 'all' or period == '5' %}<td class="number">{{ row.d5 }}</td>{% endif %}
+                        {% if period == 'all' or period == '10' %}<td class="number">{{ row.d10 }}</td>{% endif %}
+                        <td class="number">{{ row.volume_label }}</td>
                     </tr>
                     {% endfor %}
                 </tbody>
             </table>
         </div>
+        <p class="muted">
+            Next-Day Volume compares the first following trading session's volume with the average of up to 20 earlier sessions (at least 5 required).
+            For example, 1.50x means 50% above that earlier average.
+        </p>
 
         <h3>Historical Summary</h3>
-
         <div class="table-wrap">
             <table>
                 <thead>
@@ -417,44 +238,163 @@
                         <th>Events with Data</th>
                         <th>Median Return</th>
                         <th>Positive Outcomes</th>
+                        <th>Median Absolute Move</th>
+                        <th>Return Variation</th>
                     </tr>
                 </thead>
-
                 <tbody>
                     {% for day, values in summary.items %}
-                        {% if period == 'all' or period == day %}
-                        <tr>
-                            <td>{{ day }} Days</td>
-                            <td>{{ values.count }}</td>
-                            <td>{{ values.median }}</td>
-                            <td>
-                                {% if values.positive != None %}
-                                    {{ values.positive }}%
-                                {% else %}
-                                    N/A
-                                {% endif %}
-                            </td>
-                        </tr>
-                        {% endif %}
+                    {% if period == 'all' or period == day %}
+                    <tr>
+                        <td class="number">{{ day }} Day{{ day|pluralize }}</td>
+                        <td class="number">{{ values.count }}</td>
+                        <td class="number">{{ values.median }}</td>
+                        <td class="number">{{ values.positive }}</td>
+                        <td class="number">{{ values.median_absolute }}</td>
+                        <td class="number">{{ values.variation }}</td>
+                    </tr>
+                    {% endif %}
                     {% endfor %}
                 </tbody>
             </table>
         </div>
+
+        {% if chart_points|length > 1 %}
+        <h3>Median Historical Returns</h3>
+        <p class="muted">This chart shows the median return for all available periods using the selected comparison method.</p>
+        <div class="chart-box">
+            <canvas id="reactionChart" width="900" height="300" role="img"
+                    aria-label="Line chart of median historical returns after 0, 1, 3, 5, and 10 trading days"></canvas>
+        </div>
+        {{ chart_points|json_script:"reaction-chart-data" }}
+        {% endif %}
+
         {% else %}
-        <p class="notice">
-            No historical articles matched this comparison method.
-            Try selecting a different method or another article.
+            <p class="notice">No sufficiently similar earlier articles matched this method. Try a different article or method. NewsViewer does not invent matches.</p>
+        {% endif %}
+    </section>
+
+    <section>
+        <h2>Compare the Matching Methods</h2>
+        <p class="muted">
+            Each method uses its own set of historical matches. The Sentiment method compares tone, while the other methods require similar wording.
+            Some methods may have few or no matches. These results do not predict future stock prices.
+        </p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Method</th>
+                        <th>1-Day Events</th>
+                        <th>Median 1-Day Return</th>
+                        <th>Positive</th>
+                        <th>Median Absolute Move</th>
+                        <th>Same-Direction Rate</th>
+                        <th>Return Variation</th>
+                        <th>Above-Normal Volume</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for result in comparisons %}
+                    <tr {% if result.selected %}class="current-method"{% endif %}>
+                        <td><strong>{{ result.name }}</strong></td>
+                        <td class="number">{{ result.count }}</td>
+                        <td class="number">{{ result.median }}</td>
+                        <td class="number">{{ result.positive }}</td>
+                        <td class="number">{{ result.median_absolute }}</td>
+                        <td class="number">{{ result.consistency }}</td>
+                        <td class="number">{{ result.variation }}</td>
+                        <td class="number">{{ result.above_normal }}{% if result.volume_count %} <span class="muted">({{ result.volume_count }})</span>{% endif %}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% if most_consistent %}
+        <p>
+            <strong>Most consistent past direction:</strong> {{ most_consistent.name }}
+            ({{ most_consistent.consistency }} across {{ most_consistent.count }} one-day events).
+            Methods must have at least three valid events to qualify. Ties are broken by lower return variation.
+            This describes past results only, not the best method for predicting future returns.
         </p>
         {% endif %}
+        <p class="muted">
+            Same-Direction Rate is the larger of the positive and negative percentages; flat returns count toward the total.
+            Return Variation is the standard deviation of the 1-day percentage returns (lower means less variation).
+            Above-Normal Volume is the percentage of events with next-day volume higher than the earlier average;
+            the number in parentheses is the number of events with enough volume data.
+            Small samples may give misleading results.
+        </p>
     </section>
     {% endif %}
 
-    <p class="muted">
-        Educational historical comparisons only. Sentiment is calculated
-        automatically from headlines and may be imperfect.
-        News-feed timestamps may differ from publisher timestamps.
-        Similarity scores are not predictions of future performance.
+    <p class="muted footer-note">
+        Educational historical comparisons only. VADER evaluates headlines rather than full articles.
+        Event categories are informational only and are not used to find matches.
+        News-feed timestamps may differ from the original publication time.
+        Returns and volume are based on daily market data; results are not trading advice or future predictions.
     </p>
 </main>
+
+{% if selected and chart_points|length > 1 %}
+<script>
+    // Draw a small chart without needing another library or internet connection.
+    const points = JSON.parse(document.getElementById('reaction-chart-data').textContent);
+    const canvas = document.getElementById('reactionChart');
+    const ctx = canvas.getContext('2d');
+    const width = canvas.width;
+    const height = canvas.height;
+    const left = 75;
+    const right = width - 35;
+    const top = 28;
+    const bottom = height - 55;
+    const maxMove = Math.max(1, ...points.map(point => Math.abs(point.value))) * 1.2;
+
+    function xPosition(day) {
+        return left + (day / 10) * (right - left);
+    }
+    function yPosition(value) {
+        return top + (maxMove - value) / (2 * maxMove) * (bottom - top);
+    }
+
+    ctx.font = '14px Arial';
+    ctx.lineWidth = 1;
+    [-maxMove, 0, maxMove].forEach(value => {
+        const y = yPosition(value);
+        ctx.strokeStyle = value === 0 ? '#879bb0' : '#e0e8f0';
+        ctx.beginPath();
+        ctx.moveTo(left, y);
+        ctx.lineTo(right, y);
+        ctx.stroke();
+        ctx.fillStyle = '#607287';
+        ctx.textAlign = 'right';
+        ctx.fillText(value.toFixed(1) + '%', left - 12, y + 5);
+    });
+
+    ctx.strokeStyle = '#215c92';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    points.forEach((point, index) => {
+        const x = xPosition(point.day);
+        const y = yPosition(point.value);
+        if (index === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+
+    points.forEach(point => {
+        const x = xPosition(point.day);
+        const y = yPosition(point.value);
+        ctx.fillStyle = '#215c92';
+        ctx.beginPath();
+        ctx.arc(x, y, 5, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.fillStyle = '#263548';
+        ctx.textAlign = 'center';
+        ctx.fillText('Day ' + point.day, x, bottom + 25);
+        ctx.fillText((point.value >= 0 ? '+' : '') + point.value.toFixed(2) + '%', x, y - 13);
+    });
+</script>
+{% endif %}
 </body>
 </html>

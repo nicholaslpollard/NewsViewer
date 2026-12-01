@@ -1,96 +1,55 @@
 
-
 import re
-from statistics import median
+from statistics import mean, median, pstdev
 from zoneinfo import ZoneInfo
 
 from django.shortcuts import render
 
 from .models import DailyPrice, NewsArticle
+from .news_analysis import headline_similarities
 
-
-COMMON_WORDS = {
-    "the", "and", "for", "with", "from", "that", "this", "after", "before",
-    "about", "into", "more", "than", "amid", "says", "said", "will", "its",
-    "stock", "stocks", "shares", "company", "companies", "today", "new",
-}
 
 PERIODS = (1, 3, 5, 10)
-MATCH_METHODS = ("sentiment", "headline", "category", "combined")
+MATCH_METHODS = (
+    ("sentiment", "Sentiment"),
+    ("headline", "Headline Similarity"),
+    ("combined", "Headline + Sentiment"),
+)
+MIN_SIMILARITY = 0.08
 EASTERN = ZoneInfo("America/New_York")
 
-def headline_words(headline, ticker):
-    words = set(re.findall(r"[a-z0-9]+", headline.lower()))
-    return words - COMMON_WORDS - {ticker.lower()}
 
-def headline_similarity(first, second, ticker):
-    first_words = headline_words(first.headline, ticker)
-    second_words = headline_words(second.headline, ticker)
-
-    all_words = first_words | second_words
-
-    if not all_words:
-        return 0.0
-
-    return len(first_words & second_words) / len(all_words)
+def format_return(value):
+    return f"{value:+.2f}%" if value is not None else "N/A"
 
 
-def match_score(selected, other, ticker, method):
-    keyword_score = headline_similarity(selected, other, ticker)
+def format_percent(value):
+    return f"{value:.0f}%" if value is not None else "N/A"
 
-    same_category = (
-        selected.event_category == other.event_category
-        and selected.event_category != "Other"
-    )
 
+def match_score(selected, other, keyword_score, method):
     same_sentiment = selected.sentiment == other.sentiment
 
-    # Only compare articles with matching sentiment.
+    # The sentiment method compares tone, even when headlines discuss different topics.
     if method == "sentiment":
-        if not same_sentiment:
-            return None
+        return (1.0, keyword_score) if same_sentiment else None
 
-        secondary_score = 0.7 * keyword_score + 0.3 * same_category
-        return 1.0, secondary_score
-
-    # Compare articles based on headline keywords.
+    # Topic-based methods require a meaningful headline match first.
+    if keyword_score < MIN_SIMILARITY:
+        return None
     if method == "headline":
-        if keyword_score < 0.10:
-            return None
-
-        secondary_score = 0.7 * same_category + 0.3 * same_sentiment
-        return keyword_score, secondary_score
-
-    # Compare articles belonging to the same event category.
-    if method == "category":
-        if not same_category:
-            return None
-
-        secondary_score = 0.7 * keyword_score + 0.3 * same_sentiment
-        return 1.0, secondary_score
-
-    # Combine all three methods.
-    if not keyword_score and not same_category:
-        return None
-
-    combined_score = (
-        0.50 * keyword_score
-        + 0.35 * same_category
-        + 0.15 * same_sentiment
-    )
-
-    if combined_score < 0.10:
-        return None
-
-    return combined_score, keyword_score
+        return keyword_score, float(same_sentiment)
+    if method == "combined" and same_sentiment:
+        return keyword_score, 0.0
+    return None
 
 
 def price_reactions(article, prices):
     published = article.first_seen_at.astimezone(EASTERN)
     baseline_index = None
 
+    # Use the last closing price available before the news was published.
     for index, price in enumerate(prices):
-        # Use the latest completed closing price before the article.
         if price.date < published.date() or (
             price.date == published.date() and published.hour >= 16
         ):
@@ -98,169 +57,219 @@ def price_reactions(article, prices):
         else:
             break
 
-    results = {period: None for period in PERIODS}
-
-    if baseline_index is None:
-        return None, results
+    results = {day: None for day in PERIODS}
+    if baseline_index is None or prices[baseline_index].close <= 0:
+        return None, results, None
 
     baseline = prices[baseline_index].close
+    for day in PERIODS:
+        target = baseline_index + day
+        if target < len(prices):
+            results[day] = (prices[target].close / baseline - 1) * 100
 
-    if baseline <= 0:
-        return None, results
+    # Compare the next trading day's volume with up to 20 earlier sessions.
+    volume_ratio = None
+    prior_prices = prices[max(0, baseline_index - 19):baseline_index + 1]
+    next_index = baseline_index + 1
+    if next_index < len(prices) and len(prior_prices) >= 5:
+        volumes = [price.volume for price in prior_prices if price.volume > 0]
+        if len(volumes) >= 5 and prices[next_index].volume >= 0:
+            average_volume = mean(volumes)
+            if average_volume > 0:
+                volume_ratio = prices[next_index].volume / average_volume
 
-    for period in PERIODS:
-        target_index = baseline_index + period
-
-        if target_index < len(prices):
-            ending_price = prices[target_index].close
-            results[period] = (ending_price / baseline - 1) * 100
-
-    return baseline, results
+    return baseline, results, volume_ratio
 
 
-def format_return(value):
-    return f"{value:+.2f}%" if value is not None else "N/A"
+def find_matches(selected, candidates, keyword_scores, reactions, method):
+    matches = []
+
+    for article in candidates:
+        score = match_score(
+            selected, article, keyword_scores.get(article.pk, 0.0), method
+        )
+        if score is None:
+            continue
+
+        primary, secondary = score
+        baseline, returns, volume_ratio = reactions[article.pk]
+        if method == "sentiment":
+            label = "Same sentiment"
+        else:
+            label = f"{primary * 100:.0f}%"
+
+        matches.append({
+            "article": article,
+            "score": primary,
+            "secondary_score": secondary,
+            "match_label": label,
+            "baseline": baseline,
+            "returns": returns,
+            "volume_ratio": volume_ratio,
+            "volume_label": f"{volume_ratio:.2f}x" if volume_ratio is not None else "N/A",
+            "d1": format_return(returns[1]),
+            "d3": format_return(returns[3]),
+            "d5": format_return(returns[5]),
+            "d10": format_return(returns[10]),
+        })
+
+    matches.sort(
+        key=lambda row: (
+            row["score"], row["secondary_score"], row["article"].first_seen_at
+        ),
+        reverse=True,
+    )
+
+    # Hide duplicate headlines, but allow different news from the same day.
+    distinct = []
+    seen = set()
+    for row in matches:
+        article = row["article"]
+        key = (
+            article.first_seen_at.astimezone(EASTERN).date(),
+            re.sub(r"[^a-z0-9]", "", article.headline.lower()),
+        )
+        if key in seen:
+            continue
+        seen.add(key)
+        distinct.append(row)
+        if len(distinct) == 10:
+            break
+
+    return distinct
+
+
+def period_summary(matches, day):
+    values = [row["returns"][day] for row in matches if row["returns"][day] is not None]
+    if not values:
+        return {
+            "count": 0, "median": "N/A", "median_value": None,
+            "positive": "N/A", "median_absolute": "N/A", "variation": "N/A",
+            "consistency": "N/A", "consistency_value": None, "variation_value": None,
+        }
+
+    positive = sum(value > 0 for value in values)
+    negative = sum(value < 0 for value in values)
+    middle = median(values)
+    return {
+        "count": len(values),
+        "median": format_return(middle),
+        "median_value": middle,
+        "positive": format_percent(100 * positive / len(values)),
+        "median_absolute": f"{median(abs(value) for value in values):.2f}%",
+        "variation": f"{pstdev(values):.2f}%" if len(values) > 1 else "N/A",
+        "consistency": format_percent(100 * max(positive, negative) / len(values)),
+        "consistency_value": max(positive, negative) / len(values),
+        "variation_value": pstdev(values) if len(values) > 1 else None,
+    }
+
+
+def method_summary(matches):
+    one_day = period_summary(matches, 1)
+    volume_values = [
+        row["volume_ratio"] for row in matches
+        if row["returns"][1] is not None and row["volume_ratio"] is not None
+    ]
+    above_normal = (
+        format_percent(100 * sum(value > 1 for value in volume_values) / len(volume_values))
+        if volume_values else "N/A"
+    )
+    return {
+        "count": one_day["count"],
+        "median": one_day["median"],
+        "positive": one_day["positive"],
+        "median_absolute": one_day["median_absolute"],
+        "variation": one_day["variation"],
+        "consistency": one_day["consistency"],
+        "above_normal": above_normal,
+        "volume_count": len(volume_values),
+        "consistency_value": one_day["consistency_value"],
+        "variation_value": one_day["variation_value"],
+    }
 
 
 def home(request):
     ticker = request.GET.get("ticker", "TSLA").strip().upper()
-
     if not re.fullmatch(r"[A-Z0-9.\-]{1,12}", ticker):
         ticker = "TSLA"
 
     period = request.GET.get("period", "all")
-
     if period not in ("all", "1", "3", "5", "10"):
         period = "all"
 
-    # Sentiment is the default comparison method.
+    method_names = dict(MATCH_METHODS)
     match_method = request.GET.get("match", "sentiment")
-
-    if match_method not in MATCH_METHODS:
+    if match_method not in method_names:
         match_method = "sentiment"
 
-    articles = list(
-        NewsArticle.objects.filter(ticker=ticker)
-        .order_by("-first_seen_at")[:10]
-    )
+    articles = list(NewsArticle.objects.filter(ticker=ticker).order_by("-first_seen_at")[:10])
+    prices = list(DailyPrice.objects.filter(ticker=ticker).order_by("date"))
 
-    prices = list(
-        DailyPrice.objects.filter(ticker=ticker).order_by("date")
-    )
-
-    selected_id = request.GET.get("article", "")
     selected = None
-
+    selected_id = request.GET.get("article", "")
     if selected_id.isdigit():
-        selected = NewsArticle.objects.filter(
-            ticker=ticker,
-            pk=int(selected_id)
-        ).first()
+        selected = NewsArticle.objects.filter(ticker=ticker, pk=int(selected_id)).first()
 
     matches = []
     summary = {}
+    comparisons = []
+    most_consistent = None
+    chart_points = []
 
     if selected:
-        selected_date = selected.first_seen_at.astimezone(EASTERN).date()
+        chosen_date = selected.first_seen_at.astimezone(EASTERN).date()
+        candidates = [
+            article for article in NewsArticle.objects.filter(
+                ticker=ticker, first_seen_at__lt=selected.first_seen_at
+            ).exclude(pk=selected.pk)
+            if article.first_seen_at.astimezone(EASTERN).date() < chosen_date
+        ]
 
-        candidates = NewsArticle.objects.filter(
-            ticker=ticker,
-            first_seen_at__lt=selected.first_seen_at
-        ).exclude(pk=selected.pk)
+        keyword_scores = headline_similarities(selected, candidates, ticker)
+        reactions = {article.pk: price_reactions(article, prices) for article in candidates}
+        matches_by_method = {
+            method: find_matches(selected, candidates, keyword_scores, reactions, method)
+            for method, _ in MATCH_METHODS
+        }
 
-        for other in candidates:
-            # Only use events from dates before the selected article.
-            other_date = other.first_seen_at.astimezone(EASTERN).date()
-
-            if other_date >= selected_date:
-                continue
-
-            scores = match_score(
-                selected, other, ticker, match_method
-            )
-
-            if scores is None:
-                continue
-
-            score, secondary_score = scores
-            baseline, reactions = price_reactions(other, prices)
-
-            if match_method == "sentiment":
-                match_label = "Same sentiment"
-            elif match_method == "category":
-                match_label = "Same category"
-            else:
-                match_label = f"{score * 100:.0f}%"
-
-            matches.append({
-                "article": other,
-                "score": score,
-                "secondary_score": secondary_score,
-                "match_label": match_label,
-                "baseline": baseline,
-                "returns": reactions,
-                "d1": format_return(reactions[1]),
-                "d3": format_return(reactions[3]),
-                "d5": format_return(reactions[5]),
-                "d10": format_return(reactions[10]),
-            })
-
-        matches.sort(
-            key=lambda row: (
-                row["score"],
-                row["secondary_score"],
-                row["article"].first_seen_at
-            ),
-            reverse=True
+        matches = matches_by_method[match_method]
+        summary = {str(day): period_summary(matches, day) for day in PERIODS}
+        chart_points = [{"day": 0, "value": 0.0}]
+        chart_points.extend(
+            {"day": day, "value": summary[str(day)]["median_value"]}
+            for day in PERIODS if summary[str(day)]["median_value"] is not None
         )
-
-        # Keep one representative article per date and category.
-        distinct_matches = []
-        seen_events = set()
-
-        for row in matches:
-            article = row["article"]
-
-            event_key = (
-                article.first_seen_at.astimezone(EASTERN).date(),
-                article.event_category
-            )
-
-            if event_key in seen_events:
-                continue
-
-            seen_events.add(event_key)
-            distinct_matches.append(row)
-
-            if len(distinct_matches) == 10:
-                break
-
-        matches = distinct_matches
-
-        # Calculate the historical summary for each period.
-        for day in PERIODS:
-            valid = [
-                row["returns"][day]
-                for row in matches
-                if row["returns"][day] is not None
-            ]
-
-            summary[str(day)] = {
-                "count": len(valid),
-                "median": format_return(median(valid)) if valid else "N/A",
-                "positive": (
-                    round(100 * sum(value > 0 for value in valid) / len(valid))
-                    if valid else None
-                ),
+        comparisons = [
+            {
+                "name": name,
+                "selected": method == match_method,
+                **method_summary(matches_by_method[method]),
             }
+            for method, name in MATCH_METHODS
+        ]
+        # Compare only methods with at least three usable 1-day events.
+        eligible = [row for row in comparisons if row["count"] >= 3]
+        if eligible:
+            most_consistent = max(
+                eligible,
+                key=lambda row: (
+                    row["consistency_value"],
+                    -row["variation_value"],
+                    row["count"],
+                ),
+            )
 
     return render(request, "viewer/home.html", {
         "ticker": ticker,
         "articles": articles,
+        "price_count": len(prices),
         "selected": selected,
+        "match_method": match_method,
+        "match_methods": MATCH_METHODS,
+        "period": period,
         "matches": matches,
         "summary": summary,
-        "period": period,
-        "match_method": match_method,
-        "price_count": len(prices),
+        "comparisons": comparisons,
+        "most_consistent": most_consistent,
+        "chart_points": chart_points,
     })

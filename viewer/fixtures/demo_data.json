@@ -330,7 +330,7 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSllTWWNWemlPS25DWUN1SWdsYzk3X2t0SXpjZE04ZmNxNUhEdDliX1U0OXh1R1RyTDNmb1R6aG5PUE0tUVd0a0J6Q1NLcXlSUDQzbS0tWHVtOURtMzhRRExSUW9NaHZvV0x4X2hzRW1wcUo4T09Mdk85cXN6SncybmN1S3E3TGRrQ3VhVEx2OUx3UE9icU5NQTBEbTU?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-10-02T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.296
   }
@@ -372,7 +372,7 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVWp0SnROa3cwdHd3YjFYTU1sMjI1NHV6b05faUl2cWtnUU5ONlpPWGE0aElscTZJVXNnVkFwQVhENVNKWWdMM3IzY1Fya2VvZXN2bDdRQ0dMdnY5bFpEa0VhMHNRSEdaRlFjdHdZb3F3NVNJNFhnbEV0UEZsci1Md20zTzViYndrUDBqZlRKVms2LU5IekFyd3B0cVBuLVZ1eEJTblJIbF9adkxLUE1jOF9FQzZjZi16UDZ3elZIQS1qYkhhb2lDMDdoSVpUR0RLNU1lNmVSdEV5LXNrY1l6bQ?oc=5",
     "source": "Morningstar",
     "first_seen_at": "2026-09-12T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.6486
   }
@@ -484,7 +484,7 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcVJLU3ZVZl9sUDZ4Wldkb3QtYVIxZURxcWpfV0lRb1VaM3VWenNXcEdVemsxLTlQSHk5bVc0VnNydEpqTzk5cUNJZWVsYnVjQWJReWZaNmdIcXl6eDZUOTBvSWxxOXhKQ3hfbms3MXpST0VDbHFPZk5hcjZMY055Y0pzbnlONWlTNDRybVFiUnZOckVVRENqWERaTFZjeXVZUmhoWG5oWFNaQQ?oc=5",
     "source": "Morningstar",
     "first_seen_at": "2026-11-09T10:21:29Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.4019
   }
@@ -526,7 +526,7 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWDA2d3lQN2ZMVXRRT0VfcDBqbmY4X3g3bkU0OGg3cW1HcldwOEtDSzRyemlPeF9MVTJXMWV0SEsteGVpdEFINEp2VF9ubktvd0hoTVVwSjVpczUtVDdZdk1FeFNqd3BhMng4SC1aTWJxV0dTUlZycEYxVEs1TkVXTGpSVlZrT09PT082dW84Z2JheUlvdW5z?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-11-09T11:33:29Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -652,7 +652,7 @@
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2eXNCaFJfcVRFa0lubUpIY3FaU0VmY210WkRmSU1EMFdXUGduVG5TRWJNa1dRVmlHdzJKdC1kLTFMSW5nc1JnaTg5b1hhbE9lUVBoVzlha0hoZy1raXJlaVhEV3ZicUpzRlBrdVZ2Yw?oc=5",
     "source": "Investor's Business Daily",
     "first_seen_at": "2026-11-09T14:35:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.2732
   }
@@ -680,7 +680,7 @@
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2NGswdEUycm1SMmlwV2dEZHpDQ1JzdUUxdnNJQWRnbEhxVzFHMjJmSS1jcVNwS1FLVHNZSzE1a3FTR21KRWNLb0xSYS02Z1NqSDBuZy1ra1BSNnowQ3VLeHBEUzVIYXM1TGNyMGFtamZPa3FLdWVqTkt6V19LS0E?oc=5",
     "source": "CBS News",
     "first_seen_at": "2026-11-06T13:29:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -918,7 +918,7 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3Z1VlV1aGNMc3dTSGx2VWo0Uk5zZkN5LUtzOUNJWlhoRXBCTHFNRmt3SzluY1RrUFpSZmpPY1NBOGVUWW8wV3ExQUxBTUFoSENCVWJVRDcxWjBra2pscFVxeUVaYmNLTGJURGdWUEI5cXBoakY3dWptZnZiUE83dW5DQV8xQ21vdUFlY25tRFpfektYQVQ4bnNzLW1LLTMyemhPR1NMV1lTaTRN?oc=5",
     "source": "Morningstar",
     "first_seen_at": "2026-09-07T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.2263
   }
@@ -932,7 +932,7 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWQtWUZGb0ZwdEFRTVl2S25ZZmJLUy1WLWJnTkhsY3hVQkVyQWRya0hFZ0xjTFdqYjRDQW55TWtwdkdrLXlPMjAyaFlJQVo2T0c5NGJmSHFVN3owbEZZQkFlcXZ6U3V3NWpIYWtqODBLODNaemNBV3VkMXBhQW4yV0l5ZmpZQ0JKWV9lSHhIdUkzMFFzaUV5YUFMMEtUX014OEtONkJoZXAxcndP?oc=5",
     "source": "Morningstar",
     "first_seen_at": "2026-09-07T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.2263
   }
@@ -1184,7 +1184,7 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ3NkdndrSDA2VnBPdzctTmVQQzhMcmFjMjJscl9raTZQYkd6STRxSGpwVzJOS0JpZHh1TzZ2UFlPb0Jid2VldW1ITy10Ym1SdVpkaXh6cVl3aDBSYl90Y2oxUDA4U3hyTFRieUtaT2MzeVJONGpuUEoyUmRDeVQwcElEczM3N1hWa1U3NEFncUk0cUJCQTVkT1V3?oc=5",
     "source": "New York Post",
     "first_seen_at": "2026-09-03T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.6705
   }
@@ -1618,7 +1618,7 @@
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUW5PcUt1amYzdlhoaW13YkktN19DY21vMjFsbEpyaUNyYnEwdHZJMHRENWtqNXBfUldrNS12ZjRIWGFPWGY4ZVVXRnE4QTYxSnIxdTBxN1JPamtpX0pEa3BYdEFyTEdzMEdYR0lqN3R6Ym1xVVVUMnZqWXk2T05HUFpNT05fVnNCX1V6UDM2d1R0d19DLUZzMDdsZmpidGpPNFZQRC1TeU5iSW9Wc3c?oc=5",
     "source": "CNBC",
     "first_seen_at": "2026-10-13T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.296
   }
@@ -1926,7 +1926,7 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVkFWNkV4X3Exc1pRQVpXVkxTSzZMUjdHUDAyNDRIc1VXN2lIbFU2SzU1WG5JbG16VWJjbXdlLWd5VDQyYzdpdEU0UzJpQ0NPajB4Tm5oSURnVVVNUW1mUkxYZWlNcHNrMVlxaXNDeVBTdk5oUjFxZksxeHZ0UjNLc1FqbkNtUDhUNDRHMFNDVzhuUHAy?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-10-22T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -2346,7 +2346,7 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkZiLVpEUXQwRjNCTTFaR3U5MjdYVjNEOHpXeEQ2c3JqdllVUHRnV0ZyVURVRDVGMkJsT0J5cWp1RkhHdlRQN2Mtc0JMZWI5cXFObUVtUUJMOXNOaU0zRVNUMEdMUWYzdlFpOTh1TTN5eV9SV1ZYa0JNY1VxdFJtX1dQUjFlM1ZjUWdjXzRSSWM?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-09-02T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.296
   }
@@ -2696,7 +2696,7 @@
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdHNZaGh1ME9wRUVjSy1QWkxrU2pLdkxidDdXMUt5WXJmbUREai1fd1p4NV9QZ3dPUmNkSDdIN05jTU5fTE1nVGo5dGRzS1QxUy16UVFOYklKWHBhNkpZN29zaXhrUFJaQ3VsQUZPWWVzN0psTkJN?oc=5",
     "source": "CNN",
     "first_seen_at": "2026-09-06T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.0772
   }
@@ -3522,7 +3522,7 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUUdpOERzNHpnTzZ2eDFCXzlFWU5ndnZzM3RvWkl0TlBGWExxbjFxY3NZNGNoVHhHR25WU1dQTlVPZzFwaWNYdlVtMGFxek44LVkxSlFrcXlnaVBVMjhJODdlR1pKTDB3SkMyZmtRSVI2TG83ZXVGQXNWXzhzS0VnaDRmX1daS1ZqajRSOU0wdlQteHppRE9HbjlEX0ZpUE01TjdXb3NkT3hPRGYxdVFoVk9tdk8yUjRhcTM3Vkp3?oc=5",
     "source": "MarketBeat",
     "first_seen_at": "2026-10-13T07:00:00Z",
-    "event_category": "Acquisition",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.296
   }
@@ -3774,7 +3774,7 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUlrVzNmUEptY3hNRW92LWFmdGdnRV9Nb3dRbW96QXVDUUdNV001Ujh0REJaU3JqN1g4M09rSHVheTJFempDWU1WeW1sNU5JX2x3bnFLQjhLTnJGTWgzOHhieVp1STNsZ195X25ZeVBYb1ZweHFPcEV4OUEwcDlTZU5SbUtrREZlVVNib29zWTBTN1g3?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-09-07T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -3802,7 +3802,7 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblZpVXFOakZJVXc3bnBhWHJmZXlOT1lRck1EUTlBSDdZS2MxSkNRNlFmVjZvVHd0MElnVW5zakZfQ0hQc0tyM0ZkSmZaa296QXU2enNoMDlUTWdJd2luLWZXdEc4LUY1TDVYaHZodGluelFpM05OWlZJajlZWkhCMzZ0dnRPY04xUXhFd2xFMEhVVVlsQTU4?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-08-28T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.2023
   }
@@ -3816,7 +3816,7 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc04yZk1MTGNZT1k2UkxkdlRzdGx6WW1xMUhhNnd2U2tZV0pxdzRVZmlqRjUwc2F6Z1RJaXZVdTVMdFMwRkpVd3IzWEhaQlRBQUg5ZnNpX01oakZXTzk2ZWRGSmR4SzN0eFJrR2NnTGFKY2FBYS1rQkRka1RJQnNsYzJjeE1NLURRdnFQSTJhWHJWdG5qVlFSd1B4aw?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-09-03T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -5174,7 +5174,7 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHdsRkVXay1pdUdiNG4wNjlIaWpvOU9NQ3Vpci1UZVlycHZDWG1XdXB0NVFJVDFZSFFfZ0pZZWoyb0J2SG1RYi11eV92dUltUFFsM2VEWlR6d2ZwdUxhRHBNUXRBcVBPQVQ5NXdzUElGdEpCQXdsdlhzcFc1ckF2NTNNMjlVRFZfR0JtNGZtb2VFRHBkMTlfLXRISkRtSWU2SXRUMTRnUXBtUUFDUnFmTmFteEdNOGx0ejhBVjI3SEFnaWw4dU93aQ?oc=5",
     "source": "Reuters",
     "first_seen_at": "2026-07-16T07:00:00Z",
-    "event_category": "Earnings",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.6249
   }
@@ -5258,7 +5258,7 @@
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYmFCQm1SbE1MMnRienJDeVdDb0t6Vl93ODJ3VnNUdkcyQmVReGZmeTAtY3lseUdKOXMxN0M3Y1l5TWFTSmw4aFM3ZXRDeVpBTU9IaU1JSUcwT2swNEhSZTR1OTJQcldIajJ1b0R4enJ1VFg1LUdxQ2tqTUJPQXQ1WE9abTlSeGJQS2NPZG5LY2pIbDhBTWRpR3ZkS3ZWQk9sUVg5ZnFzWHBDeVNrVVM0QUNmZm5uWUF2?oc=5",
     "source": "Reuters",
     "first_seen_at": "2026-07-23T07:00:00Z",
-    "event_category": "Earnings",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.6249
   }
@@ -6280,7 +6280,7 @@
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXoyN3FBU3EzMDVValdNRWZPdFpuVlNlMXNkLXVZNWI4NGw3dk9xcDZ0S1R6OHFJQk56YmNDdFhWYkRmQ3Bsd0hKRFVBSm5DeXFkYUY3QXZRbEpRNkdQeldVYV94VXpyNzB4UC1Kd2lwQ21ULUk5RDVYMVBHZ1VaSkp1YWxtQnJKUTZ0Vl81VjhUTnREYzNQVUhLeUlLbzBLcUdScGNB?oc=5",
     "source": "Seeking Alpha",
     "first_seen_at": "2026-10-14T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.0772
   }
@@ -6350,7 +6350,7 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQW1qNmxlcDVMNnVualRqMWRpZUcwaWZNaE1zN0w3WUNKNlIzYzNfRHlYZHBmVGtmeVg5QktQSGQyY3pYVmtfQkJmUFUxMkRrNXQ5TVNMeUswRVdaWG9RN0QtVWptUjk0eEx2bktNSU55NFU2ZDVFTHVxWWFTUk1vUENITzBWYkt2THJhaGRJNHByYTMzZG84?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-10-21T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.5719
   }
@@ -6518,7 +6518,7 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFJUZXEtTXo1NFJqRVhOcmRiYXVXNzV6OEJQbnBhYTFWYkxURlRkUWNlYzlOZV80aWNJTmJVM1VOQ20yanNqWWRGX0xTQ05RaDRrd2dLQ2FtNW1WWVJEUDM2ajJuXzVSUXRzcHpKRHl1aXJuWFBYZlNNc3ZTUlBteXVIVU1IRkJ1WlBFLXlfUkxCc1Zr?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-10-01T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -6574,7 +6574,7 @@
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkFaRDFVUEFhMzI2b0RzbjdVbnRRNmlvVUV2bGZ2SXZCMUxrb1pnRTVKNUdFeFpiU2pDYXVWcVBhVVRmZkdrR3BDaUkzRk44c3VRYk1KOWFTTTRINGJ1RXlFVEs4SjdKMm5vanlrZElMMmNIN3RwT0VsaU42VW1VT0dSRTQzZHFQR09TMUlVMm5QYVE?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-10-01T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.6597
   }
@@ -6602,7 +6602,7 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa2NfUzdzSVg1LUc0LWsyUnFWNUhvUnhTX2N5WWUyWldpc0k4bmZLdFVSU0FZUGZjdEkzVnpsd3ZXTkVqUWV6ZWJRVFloRW41ZmF3VThXbXpaaGFMdG45eEV3dEJRaC12UmN0VlE0R21wTG50Ty1PZzhNWUd5UHZ5a1NVRW0xZERNckVaLVh4bmlhTjhDMkE?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-10-15T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.0772
   }
@@ -6784,7 +6784,7 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFZwUjJaQXBjR1o5dWV2UlcxUm5qTmgzVXZPcVpqb19ZczBBOUtlako4em52YnhRSHo5cjVjRVNXMTM2SndEbWNsLXFvb0x0c2NXTFhBVnNCZGVBRTlKVUV6eUlfbnA5cFU1X19PNHhULXJQYVNNeGNqSmZld1pxbmNFREZfYmNHbUtWTXhCV0NTcmIyLVk5TjN2c21DWjFLc3c?oc=5",
     "source": "Investopedia",
     "first_seen_at": "2026-10-15T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.3182
   }
@@ -6952,7 +6952,7 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMjFBMFRoOXNGUzlhQ05GYk14SF9xMlZNXzhoOUF4cG1neFBGSlh5cW1oNlFxbEV2eFhYUFVDYXNkaTA5anpEcGtWMzNlVkxPOERPREdBWDBFWWotR0pScmZ3eEVpT2JUaGk1UlZST0JQd1g4dDByd3R1bFVnc3YyS2JRLURXT0lHR2d2OXNWRHFnbWlYTE5Mci00aw?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-08-10T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.4588
   }
@@ -7162,7 +7162,7 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNazZPWFBnbFBHbm9Yb0pTZEJvTWpmYVlYRnJnX0ZlMmRvREJyNXVQQlhmLXlGY1dKc05hM21xUy1qQlNjaG5ieThrLXBSeWJyM24zR05MQlA1VDF5TWdWSkhzelBMOFlLaDhORFBwS295T0JSVWg2bFE5dmNkSHFUMXpYUlB0enR1dW9kOHBtUXc1eTU1?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-08-11T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -7316,7 +7316,7 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdzBCZ041SHNBOWV2SEFLQVZfOGJLOUIzR0Y4OTBZc0huT3E5emNUaC05aGZuM2UxcktzRHVyNDl4VFZfZU84QzUxVWtwblZxbFB6NnAxX3JmYU1LWGNMT1dKRFZSQ1RQSF9yM0RRclJxSjZwVWpFWFdKLVFZYlRhMTl1TzJvcGZTQ3ZUR3NlSm5KTzVR?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-09-06T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.1027
   }
@@ -7344,7 +7344,7 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUDl0TUhTN1FUWk54QjQ0dS1zNEFneGlDU1hfcUx3QnJsSEhvdDVQYlE2azR5Qk9YblJBTWpVc3JUbll0aUFMOTVqLWY3ejNnMlJmY2ZWUklJV3poOGRxNHpzaFd6U0pYakxKVFB2eV9wYXA4XzFJMmxkTVpyNnZGOWNNdjVMdTRjOTkySUEyNHJNbi1ucU9NaUwydw?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-07-22T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.296
   }
@@ -7358,7 +7358,7 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWm5JMmVFUG9sWm9MajVvbkhyaFhTTlRudk9kTUdHZERqOThJQ1NRMzNwTnNFUVF3WkphZ214U3V4ajRrQXBrMnFmbldyOXBsSnZhNXIzS0diSzV1WXNLZUhwM1V6YVlVUlRyLUt2VWtiOTRBNEVSemJ2QnExOUIySVcza3dDWE4zNTZuQ2dkNjY?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-07-29T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -7414,7 +7414,7 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONjZvelNuNmJjc2FEU00xel9jMU8xQUxYVEJveGtST3B5WENnNkNGRzJUbUdrRnBKelBTWl9OajhYdVRacURWcFlHQXBhekRMZWZaYldMSjFTVjJNaURUdU1XX1h2Qkl2RnBhbEJBMEtkNnlzTEJxNDZkX2Zmb2puS0o1N3dXZw?oc=5",
     "source": "Yahoo! Finance Canada",
     "first_seen_at": "2026-07-22T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.6808
   }
@@ -7736,7 +7736,7 @@
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOE1JU211Y1c4V29qYjdCcWM0NlBxSE1kb2N1UEw5WFBCRVpEWFlhSktjVlI3RWVHMW9DZl9ZTjJsRG8zbFpxeWlfbzBrcENEcll1T01XSTlZZ0lBRjVQRllmWVNNQ2VuTFEyRTdsUmZ6dnlwYmJBVnRlTEg0OHZxcXZjcVZYYUs5dU1oTXpfaFFjcmZtNVE?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-07-07T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.1027
   }
@@ -7792,7 +7792,7 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0xRR3ZqSjBPTDhBNE9OaHBPV1A2clQ0SmxSMHFjMXN1dkg5Y2NRb3ZTZWRyS3V6ZWVmWkc1Y0tTRFlIZVV0eVRBclJtUUlTd2RsdDZEeU9iMWt3aWpmQ2hDSXFROUpqeHYtdllhc3VsLXhTb05aUUNvbmx2Y01OS1FaMjZyNHQzd2lBY2J5VHptUnhLd0h3LTJnbWs?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-05-21T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.296
   }
@@ -8030,7 +8030,7 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzlZWVRPREFzUWR3QTU0d2NGLTJ6cWhvZVdjbkY1eWRVa2RyUGRPSFpBaGlmMjNvTVpBTDZjbkR1NlFLRGkyZ291OWxHWC1xRVk3YkVmNjhOb1dJNDI3blNnV19XU3Jwa3JNNUVYWVFhYl80TVVzSzN1cGU4SmFDZ09FVEFuV29zUlV0Rk1SZU9Ec3ZSdlh3QVZ0aTAzbGxtbnd3SGJkN1FkQQ?oc=5",
     "source": "NBC News",
     "first_seen_at": "2026-11-09T15:56:50Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8044,7 +8044,7 @@
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObWVFY2cxQURmMnJ2aWFxSlRfeFJzeGJDOEhxbjVqUWVpMU96Mm4wcFNBVG5BaVdBZUIwYnN3WXNsWEZld000V1ZrMl9SR0pVZFB0a21rTUV1U3NJajhTUTN6bjBmVmtIQmhtRWxyV1dyemhvcDFrT1J5TmItcGJyVmt6VGY0VW9nZVBVZ2RIalNEOUhKRGRybVgtdzBPMkpzRTBicXpTaGw3c29vUXhiR21hVmVlWk10NzgySGJwbV9MSWpLeXVpT2hJT1FqU05XTXlZMGQwS285QlhudnBJdkhrMGlRbVJsX0h5alBn?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-11-09T14:09:06Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8058,7 +8058,7 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcUVlREFfdFVvdmk1OXFEamNOcFVZTGJFX1gxZkhjYjhXNTFnZkJqUmpLLTliVmRCZUNtRGdHSDZ2cVBvRXlLdldZSG1rVmFfMFk5M1dKNnBnVnNnUzZ1NmVSNkRWakkyNktBZmhGbzJwYkh5YTZBekVPY3pyUU9lTXY1WGt4TkhLcHVPTldJb1k3MGVPdzBLcTIyVzNuRUpyRGt5cDJpMV91QzdjcWFtQy1MekMwU3lkRlNXUFNn?oc=5",
     "source": "Reuters",
     "first_seen_at": "2026-11-09T02:27:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8072,7 +8072,7 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50WjBIUUkwd0ZNMkFYTzZjQjRnOFZoc2lPTFVORzZtU0ZwOV9SNldqdUxPZ0NsUEFLZ3lDdzh3RV9ZTWZ4ek9KaWR4aENKVEFtdFIybjhqUkxvTHRFYWFocVgta1ZKRWJYYTFIZ1JpaE5uTVBfNzMzb3VkUC1iUQ?oc=5",
     "source": "CNN",
     "first_seen_at": "2026-11-09T14:37:49Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8086,7 +8086,7 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMUZnR09VQTBYd3NTN2NGczJYQU5OOWY0R2wzdW1GQTlmNTk5VTNOc3BZMXRJWG15S1JCYk45by1uNFo5eE5uanhjUkpaclRydk5mUUoxRVJaeGlac1l5b0pEaEdpeGdqU3pBTHdQSmdXOTlONnRDNWRKdXhfRlNmbkFoaFNQdw?oc=5",
     "source": "CBS News",
     "first_seen_at": "2026-11-09T14:15:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8100,7 +8100,7 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnRpX0RPT3RRQ3p4THN2ZXU2MHVWRjVrTjBteEM2cEV3RXZuU1pPQWdOdXNrZkZxcWZRdUhMWVdkWjJyM1BaVHQ1UVMzX1M3eGFEQzdpWWpPaDA4d20xSHVtWERFLVlMSHZwdWJNYUZSUHRtOEQtLXRsWWEyUU5UTlhpbkhIYnViNE1jY0g0R1l1ZGhWa25ZX2F6ZWYyRng4ZXVSd2FNQlRzendmSVJSb2RXeDR0dw?oc=5",
     "source": "Bloomberg.com",
     "first_seen_at": "2026-11-09T09:07:02Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0258
   }
@@ -8128,7 +8128,7 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTzFYLWFQR0pubVFMTlN3dGwzNnBmUktlNU9ZeUJBeWlLb3JBWWhucjVrUEhmQ0gwOGIxTGUtX0djWWI0R1gzOWs0UTktZUpod0xycmNjbl9PYTJJVVJXN2EzNm5YaWQ5bU80UkpIWVVnd3QwbVdtQmFOcHV6YTdlOU1PeXhHSm9VM08ySA?oc=5",
     "source": "The New York Times",
     "first_seen_at": "2026-11-09T10:23:54Z",
-    "event_category": "Regulatory",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8142,7 +8142,7 @@
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeU5sZExFMm9PT0FDekcxMEVUWTFWVEJVNUNBcmx0bFlzNkI2SnZYLWVlanJfdEtxN0lMV1RMZ2lfRHlYVHMwMm05dU1lNlQzS21OQlJwY1J2VThCVUpxZU5hcmxRWE8yTUNaVzlnZzRCTUJUNFFfSERTZ0RQaU9QdmRTMUZ1dEwxVDR5MzFOOXNBVmt4eW0zbHlEaWVRWWdFQUYydXVXWFIxcE5scC05YlZ4ckw1VkNtUDd1UXBGa2I2cjg?oc=5",
     "source": "Bloomberg.com",
     "first_seen_at": "2026-11-09T16:22:54Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.2732
   }
@@ -8170,7 +8170,7 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd1BJNjAwTmc1dWhNWkFEblREai1hbkhYZFBjT2MxaWV1b283RXNKTnk1emdfY2p5LWlXOEo5M0hLWWhjTG1UVmdVV2xvS09sb0tlelBpalV1Z1lTdUZ1VWJ5Uzl4cFJqeXV2ZUF5WVpTSWFGeGU4eldfdHpScTMySHpZQk9fWGc?oc=5",
     "source": "CNBC",
     "first_seen_at": "2026-11-08T20:12:09Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8184,7 +8184,7 @@
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS1ByMHpJZ2IyT0NHM3hqQW9MSW5tQURkLXpvZGxSNFloMmVqTkc2Nm1RMHo5ZzctMG5pczlpcUN1YndnYW5OU3hZUE44a1RvWElCVGwxZnVWdkV4MENhYjVWLXpXUTQ3OEJjMEZiVGtiS1plQkRyMTMxT0lBS0cxYUltYUdXQUlITmNWUWFYQnNQZUlHWXJndXQ0WldTLU1yX18zWVI1TldXZFFaMjh0Y3dyYmQ2cjB1OFNsa2Z4NFFENWdzMldzRkptTHJJQ0ZPb2dNOXVmOTZOYVBOVmt4YUhtTXZranc?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-11-09T09:55:50Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.296
   }
@@ -8212,7 +8212,7 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HRXFMT2pzMTR2MGUybjNiVm5aYUhrX0VPZGxUVmMteGIzNmFNZHgzNDRRMHFfb1pNSmxLT1d2a1dPSHlaTGpFdG84c0x4N2FMY2NtYk92M1hZLV9jQi1kQVJIM29rM0pOeFRwUTJCelpHNGpSck55UkZMUld2QQ?oc=5",
     "source": "Barron's",
     "first_seen_at": "2026-11-09T16:51:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.7184
   }
@@ -8240,7 +8240,7 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3h5dlh3Q0xZRlc5b0hQREU2TUlpV1dmQVp2bjQ4cjNPVmp3Mno4dkVURFl6dGhuSHNDemNwRWhFcllkVU1KVWpHa0p5a0lOUmlNQXEwZlJwd0FJMFY5a3UxWDdXc01tcWNRZncyLWJDSEVfQXFnemFNLWdjRkQ0LVBJbmd1NmIzMDMtTU4zSlBibGsyMHJyQ1c0dFc?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-11-09T15:14:18Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8408,7 +8408,7 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXJyckI0U3RmZ01ISFlHUVJQalRBVDlWb3ZKeGRoOXpHQTdQbDBvUzRyNFlEVk1NTkNfQXdHTWc2aFVGbnlQMUFxT3JsVFAzRzV4SUxiSXViNy1sQjgxbTJBWm9id0hxMVR3ckhhQ3FrMzZsX0lXOG9lM0xpajdZYlNLU25iV2k3TGVuWE1Xby1TSU04aWVRdUp1aGw?oc=5",
     "source": "Business Insider",
     "first_seen_at": "2026-11-09T14:35:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.2263
   }
@@ -8422,7 +8422,7 @@
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGc4bGk1cml4YmljVW9CYWVkb1RKQ1pBbTNWWWozcXF3QmhjU1hfTEgtQWQ2NXNIb0xjVE1BOHYyWDlpX1N2eW9qR1ozNnpzVVpXSVYxdHlpLTJrWXJOaXpDaHVJRFNWcU9ZYUR0YU1fYTB6eDg3Q3hNZTN5alFXOXhNblZtUFNYSkhFU2Z6cXZYTkJZZ2xCYTBaNEpUVE9xUzRZNDhZdk51T2V3X0x0Y1M2RndUQWR3MjFramdVeGI1bFp2NnU2R1NBaGNsV0V4ZFh1STBaNkI2Qi1FcklOT3VJYjhhMzE3NjZUOG9vWmc?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-11-09T16:48:23Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8436,7 +8436,7 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbm8waVZKNWVxY3ZfVUVnWS1BczZsV0R0azZEVnBfb3JfWVJ4dDlQSlBJaFp5RVhRdjZsUWJGUDllUzFtaWRvVUw1dHVUaGdXbHdnN2I2Z3JNNFpuMWIycGRiSmxGdkxsTEZkWnVMQUZVTnZEd2tVaHo0SUFxWGIwRkoyd3hzUHNZODVRRkhJZnU2eXhjWHFxRzZBLTZpbnhlYVZKZHBfcUdZZ9IBrwFBVV95cUxOTXVYSzZ4LVpyb3FtaGc4UTFXOG9GTXViRjFuWnc1eVJ6SlZ5VXFtVDZGVVhCU2lJb3Q0bXVreURvb2kwbDk4UUg3LS0zMG9RZ2NyWDdOa0RyLUE3bmswV0pjVzJhVWJXazhvcDZZZ2dVa3dlLTFaU1VDblhWbzYxQVBXcnoxWHFucktja0JyX0hKdGhQUWdXdW9naXFSZk90RlRWa0JTRE5BR2VnYWNr?oc=5",
     "source": "CNBC",
     "first_seen_at": "2026-09-29T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -8464,7 +8464,7 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnNtZ2tHRmdtNnZmbTI3NkVIV21wZm1XTUFDUTdYQmxuc3pMVmpYS0J4ZG9MbDN6b28tWDFaZ0RiWWxFc0txUmhONjc5U002VU9Ba1VrQjFuV0ZRY0VYWWlWX3ZibG1BaGZoM2ZDSXRJd3JXQ2JTVTJRSEJrZ0x6ZW9KSVlPQTNiRk9fTTZrbnFJRHcxX0JLUXlvZzluZHNHQ2lSZW5KYzF0bHRNWDlwZk5uand6MkFxcmV3Y01oQ0dEZElpS1E?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-11-09T14:55:36Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.4404
   }
@@ -8590,7 +8590,7 @@
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX09hemdsbHFnanZ3WDZtcDBYOXlUUEQyYlNhZEdJc3R0OGNTU09NS2QtQTJtMUMxSWxDblJyVmoxNWJCckFCM3drQXphMGE0SU9ORHNPN1Njb0V6VG1yZk9iS3ZlRjAxZEhzS3F1UGZBS3R2LUxER0I2SkFGd19oNE94QnpNWU9qMHZNejVjSFhMeS03MGdiRkpQS3RLa3gyb0hTMm5EWWtsb0VpU3lvOF9rYWQ2U2RVcGxF?oc=5",
     "source": "ABC7 Bay Area",
     "first_seen_at": "2026-11-09T16:47:19Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "neutral",
     "sentiment_score": 0.0
   }
@@ -10200,7 +10200,7 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHFFV09tQmtzZGZ2NldGMlNsXzRjYUxEQzBXZjdFSG5jdTk5d2FwWHgtR2NXYm1rSW5qSnRubVpUQ2x6ZV9JWHVlVHh6ZmowRWdGdlJzVHVEZkZ0WHZZRl9Da1psekVOZlF1MFhNS3c2Ym0xcGJmRGN2a2ZrMFdGRm0wR0JVejQ2LV9BTWtnWlVBS2hzTGtN?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-09-25T07:00:00Z",
-    "event_category": "Product",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.296
   }
@@ -11194,7 +11194,7 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWJuTGNDdVpXRXZCMFJQY2FRaXBQRXh2OGZqNTdqVUVhazB5OHJ1M3l5SFJIMDZFRlk4alQwVTMwYldKbk1xanRLWUpkbUhsX05tOUpYVkV0WFRJMTBWWElTUmxjdFlPbGhXYm1EMHRjUGtzRUtEaDRoR01ZS1I4X3RpdzFHbVFJWGJWU3lLM0RsSUI1akpxaHZjcGxGa0xnbkUzekhwWFZ6RWc?oc=5",
     "source": "Euronews.com",
     "first_seen_at": "2026-07-30T07:00:00Z",
-    "event_category": "Earnings",
+    "event_category": "Other",
     "sentiment": "negative",
     "sentiment_score": -0.1655
   }
@@ -11880,7 +11880,7 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2JfU2pfZDlNWjViWE9fb0x5cmlYZTNNTFlrcjZoeGltRWwyM1I0eDVZUVlwYW53dDNTOHNKQUNlUHR2QTZfMU9vd2FBc25VcmVGc2ctZHluZmFQVHJVUGRRSkJoalVRSUh3UndxZV9JMmM1RFNlSl8wcE1RQ0hBd21VZ2Y0cFhDWDViOTUtMnZvVm5MZEg4cjZVVWxCRUVKaXI2REhIYXQ?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-10-29T07:00:00Z",
-    "event_category": "Earnings",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.5346
   }
@@ -12888,7 +12888,7 @@
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd25SQU9ZbkF3ZkRDa1RBUTAtVmZXVGpRQTIyc0c3dGVFczRCaG95Qk1IMGZMSXJvWTJQdTUtdTJEWUhpOUM5OGlsQktyOUtYXzlpMG15TkZPOTdVVjBZUENqMVVlRGpxNWhkdEdSbnR0bVBXVldtU3NGbnRMU0pURHd3UkdyMVFmY3JBWngyb3VHSDA?oc=5",
     "source": "Yahoo Finance",
     "first_seen_at": "2026-08-04T07:00:00Z",
-    "event_category": "Executive",
+    "event_category": "Other",
     "sentiment": "positive",
     "sentiment_score": 0.6705
   }
