@@ -1,0 +1,106 @@
+﻿ticker,sample_index,article_id,selected_headline,selected_date,method,historical_candidates,matches,with_1day_returns,median_1day_return_pct,median_abs_1day_pct,positive_rate_pct,same_direction_rate_pct,above_normal_volume_pct,ranking_time_ms,shared_preparation_ms
+TSLA,0,34,Tesla’s Robo-Taxi Service Is Expanding...in Texas,2026-11-09,sentiment,100,10,10,3.8210,3.8210,80.00,80.00,40.00,0.3177,19.5481
+TSLA,0,34,Tesla’s Robo-Taxi Service Is Expanding...in Texas,2026-11-09,headline,100,1,1,-1.7080,1.7080,0.00,100.00,0.00,0.0596,19.5481
+TSLA,0,34,Tesla’s Robo-Taxi Service Is Expanding...in Texas,2026-11-09,combined,100,1,1,-1.7080,1.7080,0.00,100.00,0.00,0.0594,19.5481
+TSLA,20,20,"After Earnings, We Raise Our Tesla Stock Fair Value Estimate. Are Shares a Buy?",2026-10-29,sentiment,84,10,10,0.8945,2.8046,50.00,50.00,40.00,0.2632,21.1359
+TSLA,20,20,"After Earnings, We Raise Our Tesla Stock Fair Value Estimate. Are Shares a Buy?",2026-10-29,headline,84,10,10,-1.9612,2.8046,20.00,80.00,40.00,0.1451,21.1359
+TSLA,20,20,"After Earnings, We Raise Our Tesla Stock Fair Value Estimate. Are Shares a Buy?",2026-10-29,combined,84,7,7,-0.7438,2.5327,42.86,57.14,28.57,0.1084,21.1359
+TSLA,41,5,Tesla Stock Could Be in for a Massive Move. Here’s My 2027 Price Prediction,2026-10-02,sentiment,57,10,10,-1.0802,2.7460,40.00,60.00,30.00,0.2024,8.4290
+TSLA,41,5,Tesla Stock Could Be in for a Massive Move. Here’s My 2027 Price Prediction,2026-10-02,headline,57,10,10,-0.1379,2.6825,50.00,50.00,20.00,0.1908,8.4290
+TSLA,41,5,Tesla Stock Could Be in for a Massive Move. Here’s My 2027 Price Prediction,2026-10-02,combined,57,5,5,-0.8619,2.9592,40.00,60.00,20.00,0.0831,8.4290
+TSLA,62,53,Earnings at Musk's Tesla fall as spending on research cuts into profit from selling cars,2026-07-23,sentiment,33,10,10,-1.0802,2.5327,40.00,60.00,20.00,0.1520,4.3635
+TSLA,62,53,Earnings at Musk's Tesla fall as spending on research cuts into profit from selling cars,2026-07-23,headline,33,4,4,-1.0802,2.1288,25.00,75.00,25.00,0.0715,4.3635
+TSLA,62,53,Earnings at Musk's Tesla fall as spending on research cuts into profit from selling cars,2026-07-23,combined,33,4,4,-1.0802,2.1288,25.00,75.00,25.00,0.0684,4.3635
+TSLA,83,62,Tesla Q2 Earnings Preview: What To Expect From Upcoming Report,2026-07-20,sentiment,20,8,8,0.4810,3.5291,50.00,50.00,50.00,0.0879,2.4240
+TSLA,83,62,Tesla Q2 Earnings Preview: What To Expect From Upcoming Report,2026-07-20,headline,20,3,3,-2.9592,2.9592,0.00,100.00,33.33,0.0473,2.4240
+TSLA,83,62,Tesla Q2 Earnings Preview: What To Expect From Upcoming Report,2026-07-20,combined,20,0,0,N/A,N/A,N/A,N/A,N/A,0.0094,2.4240
+NVDA,0,587,Why Ousting Nvidia’s CEO May Be Worse Than the Scandal Itself,2026-11-09,sentiment,116,10,10,-1.5912,1.5912,20.00,80.00,70.00,0.5506,22.2813
+NVDA,0,587,Why Ousting Nvidia’s CEO May Be Worse Than the Scandal Itself,2026-11-09,headline,116,2,2,0.0035,1.3350,50.00,50.00,50.00,0.2140,22.2813
+NVDA,0,587,Why Ousting Nvidia’s CEO May Be Worse Than the Scandal Itself,2026-11-09,combined,116,0,0,N/A,N/A,N/A,N/A,N/A,0.0638,22.2813
+NVDA,27,572,A Message to Our Company,2026-11-08,sentiment,110,10,10,-0.9866,1.2785,20.00,80.00,50.00,0.4049,37.6115
+NVDA,27,572,A Message to Our Company,2026-11-08,headline,110,1,1,-1.5912,1.5912,0.00,100.00,100.00,0.0630,37.6115
+NVDA,27,572,A Message to Our Company,2026-11-08,combined,110,1,1,-1.5912,1.5912,0.00,100.00,100.00,0.1962,37.6115
+NVDA,55,667,Wall Street Is Looking Here. I’m Looking Somewhere Else,2026-08-31,sentiment,84,10,10,1.2964,1.5379,60.00,60.00,70.00,0.5735,12.3880
+NVDA,55,667,Wall Street Is Looking Here. I’m Looking Somewhere Else,2026-08-31,headline,84,7,7,-1.5912,1.5912,28.57,71.43,85.71,0.1794,12.3880
+NVDA,55,667,Wall Street Is Looking Here. I’m Looking Somewhere Else,2026-08-31,combined,84,5,5,-1.5912,1.5912,40.00,60.00,80.00,0.0957,12.3880
+NVDA,83,653,Nvidia earnings in focus: Why its networking segment is growing faster than compute,2026-08-25,sentiment,56,10,10,0.0021,1.2964,50.00,50.00,60.00,0.4223,9.3405
+NVDA,83,653,Nvidia earnings in focus: Why its networking segment is growing faster than compute,2026-08-25,headline,56,0,0,N/A,N/A,N/A,N/A,N/A,0.0858,9.3405
+NVDA,83,653,Nvidia earnings in focus: Why its networking segment is growing faster than compute,2026-08-25,combined,56,0,0,N/A,N/A,N/A,N/A,N/A,0.0870,9.3405
+NVDA,111,695,"If You'd Invested $10,000 in Nvidia Stock 10 Years Ago, Here's How Much You'd Have Today",2026-06-07,sentiment,28,10,10,1.2964,1.2964,70.00,70.00,90.00,0.1042,7.0425
+NVDA,111,695,"If You'd Invested $10,000 in Nvidia Stock 10 Years Ago, Here's How Much You'd Have Today",2026-06-07,headline,28,6,6,1.2964,1.2964,66.67,66.67,100.00,0.0705,7.0425
+NVDA,111,695,"If You'd Invested $10,000 in Nvidia Stock 10 Years Ago, Here's How Much You'd Have Today",2026-06-07,combined,28,4,4,1.2964,1.2964,100.00,100.00,100.00,0.0486,7.0425
+AAPL,0,143,Where Will Apple Stock Be in 5 Years?,2026-11-09,sentiment,192,10,10,-0.4006,0.5230,30.00,70.00,30.00,0.3671,29.5971
+AAPL,0,143,Where Will Apple Stock Be in 5 Years?,2026-11-09,headline,192,1,1,0.9409,0.9409,100.00,100.00,100.00,0.0872,29.5971
+AAPL,0,143,Where Will Apple Stock Be in 5 Years?,2026-11-09,combined,192,1,1,0.9409,0.9409,100.00,100.00,100.00,0.1110,29.5971
+AAPL,40,109,"Apple Shares Slip, Meta Debt Costs Rise",2026-11-03,sentiment,156,10,10,-0.4176,1.0495,40.00,60.00,40.00,0.2049,21.9894
+AAPL,40,109,"Apple Shares Slip, Meta Debt Costs Rise",2026-11-03,headline,156,8,8,-0.4847,1.1067,25.00,75.00,25.00,0.1485,21.9894
+AAPL,40,109,"Apple Shares Slip, Meta Debt Costs Rise",2026-11-03,combined,156,0,0,N/A,N/A,N/A,N/A,N/A,0.0613,21.9894
+AAPL,80,144,Tim Cook sold nearly $63.9 million in Apple shares this month,2026-10-06,sentiment,121,10,10,-0.2397,0.7186,40.00,60.00,10.00,0.9701,29.1418
+AAPL,80,144,Tim Cook sold nearly $63.9 million in Apple shares this month,2026-10-06,headline,121,9,9,-0.0523,2.6132,44.44,55.56,33.33,0.1695,29.1418
+AAPL,80,144,Tim Cook sold nearly $63.9 million in Apple shares this month,2026-10-06,combined,121,4,4,0.6939,1.1270,50.00,50.00,25.00,0.1055,29.1418
+AAPL,120,171,Apple Shares Jump Tuesday While the Nasdaq Plummets: Here’s Why It Led Magnificent 7 Stocks,2026-08-18,sentiment,80,10,10,-1.4704,1.4704,30.00,70.00,70.00,0.5490,22.3408
+AAPL,120,171,Apple Shares Jump Tuesday While the Nasdaq Plummets: Here’s Why It Led Magnificent 7 Stocks,2026-08-18,headline,80,4,4,-0.6049,1.4140,50.00,50.00,100.00,0.1755,22.3408
+AAPL,120,171,Apple Shares Jump Tuesday While the Nasdaq Plummets: Here’s Why It Led Magnificent 7 Stocks,2026-08-18,combined,80,1,1,0.6774,0.6774,100.00,100.00,100.00,0.1029,22.3408
+AAPL,160,172,Apple (AAPL) Stock Could Be 29% Overvalued Following Its AI Lawsuit,2026-07-15,sentiment,40,9,9,0.6311,0.6311,55.56,55.56,11.11,0.1383,8.8321
+AAPL,160,172,Apple (AAPL) Stock Could Be 29% Overvalued Following Its AI Lawsuit,2026-07-15,headline,40,7,7,-0.1587,0.6311,42.86,57.14,0.00,0.1062,8.8321
+AAPL,160,172,Apple (AAPL) Stock Could Be 29% Overvalued Following Its AI Lawsuit,2026-07-15,combined,40,6,6,0.2362,0.4578,50.00,50.00,0.00,0.0878,8.8321
+AMZN,0,881,Andy Jassy Just Announced Fantastic News for Amazon Stock Investors,2026-11-09,sentiment,113,10,10,1.8006,2.7644,70.00,70.00,50.00,0.6716,19.2572
+AMZN,0,881,Andy Jassy Just Announced Fantastic News for Amazon Stock Investors,2026-11-09,headline,113,8,8,-0.7697,3.0796,37.50,62.50,62.50,0.1470,19.2572
+AMZN,0,881,Andy Jassy Just Announced Fantastic News for Amazon Stock Investors,2026-11-09,combined,113,4,4,-1.3206,2.1905,25.00,75.00,50.00,0.2671,19.2572
+AMZN,23,864,Amazon stock setup into today’s earnings: What could push shares higher or lower?,2026-10-29,sentiment,86,10,10,2.2487,3.9047,70.00,70.00,50.00,0.5074,12.4856
+AMZN,23,864,Amazon stock setup into today’s earnings: What could push shares higher or lower?,2026-10-29,headline,86,10,10,0.5161,2.8687,60.00,60.00,50.00,0.3467,12.4856
+AMZN,23,864,Amazon stock setup into today’s earnings: What could push shares higher or lower?,2026-10-29,combined,86,10,10,2.2487,3.9047,70.00,70.00,50.00,0.2410,12.4856
+AMZN,46,859,Here's My Top Reason to Buy Amazon Stock Right Now,2026-09-24,sentiment,69,10,10,-0.3580,1.2760,40.00,60.00,30.00,0.4173,9.3449
+AMZN,46,859,Here's My Top Reason to Buy Amazon Stock Right Now,2026-09-24,headline,69,10,10,-0.3580,1.3505,40.00,60.00,50.00,0.4840,9.3449
+AMZN,46,859,Here's My Top Reason to Buy Amazon Stock Right Now,2026-09-24,combined,69,10,10,-0.3580,1.2760,40.00,60.00,30.00,0.4173,9.3449
+AMZN,69,892,A $4 Billion Reason Why Amazon Stock Is Falling Today,2026-08-04,sentiment,42,4,4,1.0245,2.2140,50.00,50.00,75.00,0.0733,13.5292
+AMZN,69,892,A $4 Billion Reason Why Amazon Stock Is Falling Today,2026-08-04,headline,42,2,2,1.6772,2.9034,50.00,50.00,100.00,0.0501,13.5292
+AMZN,69,892,A $4 Billion Reason Why Amazon Stock Is Falling Today,2026-08-04,combined,42,1,1,-1.2263,1.2263,0.00,100.00,100.00,0.0333,13.5292
+AMZN,92,884,"Going Into Earnings, Is Amazon Stock a Buy, a Sell, or Fairly Valued?",2026-07-27,sentiment,23,10,10,0.0706,1.1710,60.00,60.00,50.00,0.1833,4.7816
+AMZN,92,884,"Going Into Earnings, Is Amazon Stock a Buy, a Sell, or Fairly Valued?",2026-07-27,headline,23,4,4,-0.7777,1.1713,25.00,75.00,25.00,0.0575,4.7816
+AMZN,92,884,"Going Into Earnings, Is Amazon Stock a Buy, a Sell, or Fairly Valued?",2026-07-27,combined,23,3,3,-0.3292,1.1164,33.33,66.67,0.00,0.0434,4.7816
+MSFT,0,717,MSFT Stock Quote Price and Forecast,2026-11-08,sentiment,124,10,10,-0.9927,0.9927,20.00,80.00,70.00,0.3762,23.6838
+MSFT,0,717,MSFT Stock Quote Price and Forecast,2026-11-08,headline,124,2,2,0.6940,0.6940,100.00,100.00,0.00,0.1525,23.6838
+MSFT,0,717,MSFT Stock Quote Price and Forecast,2026-11-08,combined,124,2,2,0.6940,0.6940,100.00,100.00,0.00,0.1531,23.6838
+MSFT,24,718,Microsoft earnings press release available on Investor Relations website,2026-10-28,sentiment,99,10,10,-0.1035,0.7796,50.00,50.00,50.00,0.6053,19.7407
+MSFT,24,718,Microsoft earnings press release available on Investor Relations website,2026-10-28,headline,99,9,9,0.8449,1.2151,66.67,66.67,55.56,0.2848,19.7407
+MSFT,24,718,Microsoft earnings press release available on Investor Relations website,2026-10-28,combined,99,6,6,0.4382,1.0300,66.67,66.67,50.00,0.2159,19.7407
+MSFT,49,746,Microsoft Stock Is Flat So Far in 2026. Is a Rally Coming to End the Year?,2026-09-11,sentiment,75,10,10,-0.3060,0.8710,50.00,50.00,30.00,0.2686,17.0701
+MSFT,49,746,Microsoft Stock Is Flat So Far in 2026. Is a Rally Coming to End the Year?,2026-09-11,headline,75,4,4,-0.0977,0.6780,50.00,50.00,50.00,0.0916,17.0701
+MSFT,49,746,Microsoft Stock Is Flat So Far in 2026. Is a Rally Coming to End the Year?,2026-09-11,combined,75,2,2,0.5803,0.5803,100.00,100.00,50.00,0.0561,17.0701
+MSFT,74,784,Microsoft Stock Jumps as Azure Passes $100 Billion in Revenue,2026-07-30,sentiment,45,10,10,-0.6606,0.7144,40.00,60.00,50.00,0.1936,7.4429
+MSFT,74,784,Microsoft Stock Jumps as Azure Passes $100 Billion in Revenue,2026-07-30,headline,45,10,10,-0.7144,0.8779,40.00,60.00,80.00,0.1718,7.4429
+MSFT,74,784,Microsoft Stock Jumps as Azure Passes $100 Billion in Revenue,2026-07-30,combined,45,4,4,0.1635,0.8779,50.00,50.00,50.00,0.0748,7.4429
+MSFT,99,832,IREN's Revenue Target Slips as Microsoft Rethinks Network Design,2026-07-11,sentiment,25,8,8,0.2432,0.8241,62.50,62.50,12.50,0.1069,6.3334
+MSFT,99,832,IREN's Revenue Target Slips as Microsoft Rethinks Network Design,2026-07-11,headline,25,5,5,1.0414,1.7667,60.00,60.00,60.00,0.0684,6.3334
+MSFT,99,832,IREN's Revenue Target Slips as Microsoft Rethinks Network Design,2026-07-11,combined,25,1,1,1.0414,1.0414,100.00,100.00,0.00,0.0250,6.3334
+RKLB,0,489,Why Nov. 9 Could Be a Huge Day for Rocket Lab Investors,2026-11-08,sentiment,124,10,10,1.7085,6.0414,60.00,60.00,70.00,0.5914,24.1958
+RKLB,0,489,Why Nov. 9 Could Be a Huge Day for Rocket Lab Investors,2026-11-08,headline,124,3,3,0.9115,1.3182,66.67,66.67,33.33,0.1787,24.1958
+RKLB,0,489,Why Nov. 9 Could Be a Huge Day for Rocket Lab Investors,2026-11-08,combined,124,3,3,0.9115,1.3182,66.67,66.67,33.33,0.1036,24.1958
+RKLB,25,459,Rocket Lab stock falls after delaying Neutron rocket to 2027,2026-10-14,sentiment,99,10,10,-1.2087,2.8921,40.00,60.00,60.00,0.3832,13.1258
+RKLB,25,459,Rocket Lab stock falls after delaying Neutron rocket to 2027,2026-10-14,headline,99,8,8,-1.2087,2.8742,25.00,75.00,75.00,0.1486,13.1258
+RKLB,25,459,Rocket Lab stock falls after delaying Neutron rocket to 2027,2026-10-14,combined,99,1,1,-0.0375,0.0375,0.00,100.00,100.00,0.0616,13.1258
+RKLB,50,527,Where Will Rocket Lab Stock Be by This Time Next Year?,2026-09-10,sentiment,75,10,10,0.1761,1.7082,50.00,50.00,60.00,0.2406,10.7269
+RKLB,50,527,Where Will Rocket Lab Stock Be by This Time Next Year?,2026-09-10,headline,75,4,4,0.1761,0.6748,50.00,50.00,50.00,0.0804,10.7269
+RKLB,50,527,Where Will Rocket Lab Stock Be by This Time Next Year?,2026-09-10,combined,75,3,3,0.3897,0.3897,66.67,66.67,66.67,0.0666,10.7269
+RKLB,75,529,Rocket Lab Shares Rise After $397 Million Space Force Contract,2026-08-05,sentiment,50,10,10,0.9115,6.5758,60.00,60.00,60.00,0.1577,5.6874
+RKLB,75,529,Rocket Lab Shares Rise After $397 Million Space Force Contract,2026-08-05,headline,50,10,10,-1.0119,6.9899,50.00,50.00,40.00,0.1476,5.6874
+RKLB,75,529,Rocket Lab Shares Rise After $397 Million Space Force Contract,2026-08-05,combined,50,4,4,0.9115,1.9234,75.00,75.00,50.00,0.0726,5.6874
+RKLB,100,564,Rocket Lab's $8 Billion Iridium Deal Sends Shares Higher,2026-06-29,sentiment,24,6,6,-4.7556,6.5758,33.33,66.67,83.33,0.0825,2.8312
+RKLB,100,564,Rocket Lab's $8 Billion Iridium Deal Sends Shares Higher,2026-06-29,headline,24,2,2,-6.5758,6.5758,0.00,100.00,100.00,0.0379,2.8312
+RKLB,100,564,Rocket Lab's $8 Billion Iridium Deal Sends Shares Higher,2026-06-29,combined,24,2,2,-6.5758,6.5758,0.00,100.00,100.00,0.0352,2.8312
+SPCX,0,321,Prediction: $500 a Month Invested in SpaceX Stock Will Be Worth This Much by Year-End 2030,2026-11-09,sentiment,134,10,9,-0.5632,4.2296,44.44,55.56,25.00,0.4170,19.3810
+SPCX,0,321,Prediction: $500 a Month Invested in SpaceX Stock Will Be Worth This Much by Year-End 2030,2026-11-09,headline,134,10,9,-0.4000,1.8900,44.44,55.56,11.11,0.1851,19.3810
+SPCX,0,321,Prediction: $500 a Month Invested in SpaceX Stock Will Be Worth This Much by Year-End 2030,2026-11-09,combined,134,5,5,-0.5632,2.5855,40.00,60.00,0.00,0.1242,19.3810
+SPCX,26,357,Here's how options traders are preparing for SpaceX earnings,2026-10-20,sentiment,108,10,8,0.9222,1.3217,75.00,75.00,14.29,0.2616,24.7468
+SPCX,26,357,Here's how options traders are preparing for SpaceX earnings,2026-10-20,headline,108,10,10,1.1049,6.4222,60.00,60.00,55.56,0.2187,24.7468
+SPCX,26,357,Here's how options traders are preparing for SpaceX earnings,2026-10-20,combined,108,3,3,1.3217,1.3217,66.67,66.67,0.00,0.0937,24.7468
+SPCX,53,405,David Einhorn Warns SpaceX's $1.75 Trillion Valuation Could Mark Speculative Top as Morgan Stanley Sees 113% Upside - Earnings Season Outlook,2026-08-31,sentiment,81,10,8,8.2912,9.4298,62.50,62.50,62.50,0.3101,14.9470
+SPCX,53,405,David Einhorn Warns SpaceX's $1.75 Trillion Valuation Could Mark Speculative Top as Morgan Stanley Sees 113% Upside - Earnings Season Outlook,2026-08-31,headline,81,5,2,6.2563,9.5721,50.00,50.00,50.00,0.0995,14.9470
+SPCX,53,405,David Einhorn Warns SpaceX's $1.75 Trillion Valuation Could Mark Speculative Top as Morgan Stanley Sees 113% Upside - Earnings Season Outlook,2026-08-31,combined,81,2,1,15.8284,15.8284,100.00,100.00,100.00,0.0661,14.9470
+SPCX,80,401,SpaceX Stock Closes at New Low Amid Pre-Earnings Volatility and Looming Lockup Expiry - Earnings Yield Analysis,2026-08-01,sentiment,54,10,9,-3.3390,3.5554,33.33,66.67,14.29,0.2350,7.9584
+SPCX,80,401,SpaceX Stock Closes at New Low Amid Pre-Earnings Volatility and Looming Lockup Expiry - Earnings Yield Analysis,2026-08-01,headline,54,6,6,-1.0736,2.2216,33.33,66.67,16.67,0.1772,7.9584
+SPCX,80,401,SpaceX Stock Closes at New Low Amid Pre-Earnings Volatility and Looming Lockup Expiry - Earnings Yield Analysis,2026-08-01,combined,54,3,3,0.9767,3.0789,66.67,66.67,33.33,0.1130,7.9584
+SPCX,107,408,SpaceX has several big dates coming up that investors shouldn't forget,2026-06-22,sentiment,25,8,3,19.6024,19.6024,66.67,66.67,N/A,0.1491,4.0150
+SPCX,107,408,SpaceX has several big dates coming up that investors shouldn't forget,2026-06-22,headline,25,4,2,1.5850,18.0174,50.00,50.00,0.00,0.0864,4.0150
+SPCX,107,408,SpaceX has several big dates coming up that investors shouldn't forget,2026-06-22,combined,25,2,1,19.6024,19.6024,100.00,100.00,N/A,0.0547,4.0150
